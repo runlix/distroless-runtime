@@ -1,13 +1,13 @@
 {
   "image": "ghcr.io/runlix/distroless-runtime-v2-canary",
   "version": null,
-  "sha": "dfd35305472a5ca284b16c027105031a319f1ec0",
-  "short_sha": "dfd3530",
-  "published_at": "2026-11-25T01:54:02Z",
+  "sha": "5a200d2d275cddebc3245bac31ad495e48e99ac5",
+  "short_sha": "5a200d2",
+  "published_at": "2026-12-19T07:09:44Z",
   "manifests": [
     {
       "tag": "debug",
-      "digest": "sha256:cd31c223921fb46b13fd81777e3217fd6d5d41f1df00b0ff7af7317dda15469b",
+      "digest": "sha256:cfd34743b1ee70e1a01d16860e526cf3ae73210fc720c969960fcf927568c9a4",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
@@ -15,7 +15,7 @@
     },
     {
       "tag": "stable",
-      "digest": "sha256:a4b315d954a52b7636198d066a7d1362690b44378b9552bad777404edc134f96",
+      "digest": "sha256:63e1153d423fd6bf62a30a32aed6b35be30d732631756828d3c22e98cf9fc1b0",
       "platforms": [
         "linux/amd64",
         "linux/arm64"
